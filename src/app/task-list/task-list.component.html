@@ -1,0 +1,25 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>liste des tâches</title>
+</head>
+<body>
+    <div class="form-container">
+        <h2 class="title">Tâches assignées</h2>
+        @if(taskList.length > 0){
+            @for (task of taskList; track task.id) {
+                <div class="task-item" (click)="selectTask(task)"> 
+                    <span class="item-title">{{task.name}}</span>
+                    <span class="item-date">créé le {{task.created | date: 'd MMMM yyyy, à HH:mm'}}</span>
+                </div>
+            }
+        }@else {
+            <div class="no-tasks-message">
+                <p>Aucune tâche n'est assignée pour le moment. 🎉</p>
+            </div>
+        }
+    </div>
+</body>
+</html>
+

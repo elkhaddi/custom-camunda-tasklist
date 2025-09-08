@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="form-container">
+        <form [formGroup]="affectPoleForm" (ngSubmit)="onSubmit()">
+            <div class="form-group">
+                <label for="assign-to" class="label">à qui voulez vous affecter cette opportunité?<span class="required">*</span></label>
+                <select id="assign-to" class="select-field" formControlName = "dPole">
+                    <option disabled selected>Sélectionner</option>
+                    <option value="user1">Utilisateur 1</option>
+                    <option value="user2">Utilisateur 2</option>
+                    <option value="user3">Utilisateur 3</option>
+                </select>
+                <button type="submit" class="submit-button">Soumettre</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

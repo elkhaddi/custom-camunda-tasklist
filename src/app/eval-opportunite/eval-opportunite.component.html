@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="form-container">
+        <form [formGroup]="evalOpportuniteForm" (ngSubmit)="onSubmit()">
+            <p class="question">Est-ce qu'il s'agit d'une bonne opportunité?<span class="required">*</span></p>
+            <div class="radio-group">
+                <label class="radio-label">
+                <input type="radio" name="estBonneOpportunite" value="true" formControlName="estBonneOpportunite">
+                Oui
+                </label>
+                <label class="radio-label">
+                <input type="radio" name="estBonneOpportunite" value="false" formControlName="estBonneOpportunite">
+                Non
+                </label>
+            </div>
+            <label for="commentaire" class="comment-label">Commentaire</label>
+            <textarea class="comment-box" id="commentaire" formControlName="commentaire"></textarea>
+            <button type="submit" class="submit-button">Soumettre</button>
+        </form>
+    </div>
+</body>
+</html>

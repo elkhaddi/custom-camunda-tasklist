@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="form-container">
+        <form [formGroup]="etudeOpportuniteForm" (ngSubmit)="onSubmit()">
+            <p class="question">Est-ce que l'étude est concluante?<span class="required">*</span></p>
+            <div class="radio-group">
+                <label class="radio-label">
+                <input type="radio" name="estConcluante" value="true" formControlName="estConcluante">
+                Oui
+                </label>
+                <label class="radio-label">
+                <input type="radio" name="estConcluante" value="false" formControlName="estConcluante">
+                Non
+                </label>
+            </div>
+            <label for="commentaire" class="comment-label">Commentaire</label>
+            <textarea class="comment-box" id="commentaire" formControlName="commentaire"></textarea>
+            <button type="submit" class="submit-button">Soumettre</button>
+        </form>
+    </div>
+</body>
+</html>
